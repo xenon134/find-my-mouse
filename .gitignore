@@ -1,0 +1,12 @@
+# build artifacts
+/find-my-mouse
+/wlshot
+
+# generated from the vendored protocol XML by wayland-scanner (see Makefile)
+*-client-protocol.h
+*-protocol.c
+
+# editors / misc
+*~
+*.o
+__pycache__/
